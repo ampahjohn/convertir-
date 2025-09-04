@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Définit le type de document HTML et la langue (en anglais) -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Définit la feuille de style pour le design (devise.css) -->
+    <link rel="stylesheet" href="devise.css">
+    <!-- Définit le titre de la page -->
+    <title>Convertisseur de Devises</title>
+</head>
+<body>
+    <!-- Conteneur principal du convertisseur de devises -->
+    <div class="converter-container">
+        <!-- Titre principal -->
+        <h1>Convertisseur de Devises</h1>
+        <!-- Section pour entrer le montant à convertir -->
+        <div>
+            <label for="amount">Montant :</label>
+            <!-- Champ d'entrée numérique pour le montant -->
+            <input type="number" id="amount" placeholder="Entrez le montant" />
+        </div>
+        <!-- Section pour choisir la devise d'origine -->
+        <div>
+            <label for="from">De :</label>
+            <!-- Menu déroulant (select) pour choisir la devise d'origine -->
+            <select id="from">
+                <option value="usd">USD - Dollar américain</option>
+                <option value="eur">EUR - Euro</option>
+                <option value="cfa">CFA - Franc CFA</option>
+            </select>
+        </div>
+        <!-- Section pour choisir la devise de destination -->
+        <div>
+            <label for="to">À :</label>
+            <!-- Menu déroulant (select) pour choisir la devise de destination -->
+            <select id="to">
+                <option value="usd">USD - Dollar américain</option>
+                <option value="eur">EUR - Euro</option>
+                <option value="cfa">CFA - Franc CFA</option>
+            </select>
+        </div>
+        <!-- Bouton pour déclencher la conversion -->
+        <button onclick="convertCurrency()">Convertir</button>
+        <!-- Paragraphe pour afficher le résultat de la conversion -->
+        <p id="result"></p>
+    </div>
+
+    <!-- Inclusion du fichier JavaScript (devise.js) -->
+    <script src="devise.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+body {
+    /* Réinitialise les marges par défaut du corps de la page */
+    margin: 0;
+    /* Définit la police de caractères par défaut */
+    font-family: 'Arial', sans-serif;
+    /* Crée un dégradé linéaire de bleu à gris pour le fond */
+    background: linear-gradient(to right, #3498db, #2c3e50);
+    /* Définit la couleur du texte */
+    color: #fff;
+    /* Utilise Flexbox pour centrer les éléments horizontalement et verticalement */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Définit la hauteur à 100% de la hauteur de la vue (viewport) */
+    height: 100vh;
+}
+
+.converter-container {
+    /* Fond gris transparent avec une opacité de 0.8 */
+    background: rgba(44, 62, 80, 0.8);
+    /* Ajoute du rembourrage autour du conteneur */
+    padding: 30px;
+    /* Ajoute des coins arrondis au conteneur */
+    border-radius: 15px;
+    /* Centre le texte à l'intérieur du conteneur */
+    text-align: center;
+    /* Ajoute une ombre légère au conteneur */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+label {
+    /* Affiche les balises label en tant que bloc avec une marge en bas de 10px */
+    display: block;
+    margin-bottom: 10px;
+}
+
+input, select {
+    /* Ajoute du rembourrage, une marge en bas et utilise 100% de la largeur du conteneur */
+    padding: 12px;
+    margin-bottom: 15px;
+    width: 100%;
+    /* Inclut la bordure et le rembourrage dans la largeur totale */
+    box-sizing: border-box;
+}
+
+button {
+    /* Ajoute du rembourrage, une couleur de fond, une couleur de texte, et enlève la bordure */
+    padding: 15px;
+    background: #3498db;
+    color: #fff;
+    border: none;
+    /* Définit le curseur de la souris comme pointeur au survol du bouton */
+    cursor: pointer;
+    /* Ajoute un effet de transition pour le fond du bouton */
+    transition: background 0.3s ease-in-out;
+}
+
+button:hover {
+    /* Change la couleur de fond au survol du bouton */
+    background: #2980b9;
+}
+
+#result {
+    /* Met en gras le texte du résultat */
+    font-weight: bold;
+    /* Ajoute une marge en haut de 20px */
+    margin-top: 20px;
+    /* Définit la taille de la police du résultat à 18px */
+    font-size: 18px;
+}
